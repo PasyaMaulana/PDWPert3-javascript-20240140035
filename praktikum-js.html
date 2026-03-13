@@ -1,0 +1,67 @@
+<!doctype html>
+<html>
+  <head>
+    <title>PDW - Praktikum JavaScript</title>
+
+    <style>
+      body {
+        font-family: Arial, sans-serif;
+        background-color: #f4f6f9;
+        text-align: center;
+        padding-top: 50px;
+      }
+
+      h1 {
+        color: #333;
+      }
+
+      .container {
+        background: white;
+        width: 400px;
+        margin: auto;
+        padding: 25px;
+        border-radius: 10px;
+        box-shadow: 0px 0px 10px rgba(0, 0, 0, 0.1);
+      }
+
+      button {
+        padding: 10px 20px;
+        margin: 10px;
+        border: none;
+        background-color: #007bff;
+        color: white;
+        border-radius: 5px;
+        cursor: pointer;
+      }
+
+      button:hover {
+        background-color: #0056b3;
+      }
+
+      #hasil {
+        margin-top: 20px;
+        font-weight: bold;
+        color: #444;
+      }
+    </style>
+  </head>
+
+  <body>
+    <div class="container">
+      <h1>Praktikum JavaScript</h1>
+      <p>Contoh Pop Up Alert dan Date</p>
+
+      <script>
+        alert("Selamat datang di Praktikum JavaScript!");
+      </script>
+
+      <button onclick="alertNama()">Tampilkan Nama</button>
+
+      <button onclick="tampilkanTanggal()">Tampilkan Tanggal</button>
+
+      <div id="hasil"></div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
